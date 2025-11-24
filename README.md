@@ -52,7 +52,7 @@ Carefully review the 'report*.html" file to confirm that the eye voxel extractio
 
 <img src="media/eye_voxels.png" alt="eye_voxels" width="80%"/>
 
-### Step 4: Run the Hidden Markov Model (HMM)
+### Step 5: Run the Hidden Markov Model (HMM)
 
 Open "run_HMMeye.ipynb", select your conda environment (here: 'HMMeye'), and follow the steps described in the notebook. An HMM will be trained and tested to segment the eye-voxel time series into events. 
 For more details, please see [Nau et al. 2024](https://doi.org/10.1101/2024.10.19.619187). 
